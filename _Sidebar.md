@@ -1,6 +1,6 @@
 # Shopdeck Wiki
 
 ***
-
-- [[Home]]
-- [[Setup the server environment]]
+https://github.com/Ghibbi64/shopdeck/wiki/_Sidebar/_edit
+- ## [[Home]]
+- ## [[Setup the server environment]]
