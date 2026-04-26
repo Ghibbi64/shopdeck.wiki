@@ -4,4 +4,4 @@
 
 ## 📄 Pages
 - [[Home]]
-- [[Setup-Environment]]
+- [[Setup the server environment]]
