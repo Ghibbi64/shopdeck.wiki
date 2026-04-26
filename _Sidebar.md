@@ -1,4 +1,4 @@
-# Shopdeck Wiki
+# Index
 
 ***
 - ## [[Home]]
