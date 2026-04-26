@@ -13,11 +13,7 @@ After that we are gonna download all the dependencies and the correct python ver
 uv sync
 source .venv/bin/activate
 ```
-**If you are developing on this** and **changed the Django models by yourself** you need to create the new migration files (if you don't you shouldn't do this):
-```
-python manage.py makemigrations
-```
-Ok now for everyone, we will create the shopdeck database:
+We now will create the shopdeck database:
 ```
 python manage.py migrate
 ```
