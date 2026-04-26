@@ -13,7 +13,7 @@ After that we are gonna download all the dependencies and the correct python ver
 uv sync
 source .venv/bin/activate
 ```
-**If you are developing** and editing the shopdeckdb model alongside my updates you should do: (if not you can skip this one)
+**If you are developing on this** and changed the Django models run (if not you can skip this one):
 ```
 python manage.py makemigrations
 python manage.py makemigrations shopdeckdb
