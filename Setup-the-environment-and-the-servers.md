@@ -27,5 +27,18 @@ Shopdeck needs a ssl certificate to work, if you are working in a development se
 ```
 ./mkcert-v1.4.4-linux-amd64 your_ip
 ```
+Now you need to copy those in the root of your shopdeck folder and edit the 2 start_server script in the root to reference your pem and key-pem certificate, and change the ip address to match yours.
 ### Finalizing everything
-Yay you finished the setup, now everything you need to do to 
+Yay you finished the setup, now everything you need to do start the server is:
+1. Being sure to be inside the virtual environment (there should be written (shopdeck) on the left, otherways:
+```
+source .venv/bin/activate
+```
+2. Start the servers, you can run them in 2 different terminal window or just use tmux, it's the same:
+```
+./start_server.sh
+./start_server2.sh
+```
+## DONE
+
+
