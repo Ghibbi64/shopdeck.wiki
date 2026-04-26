@@ -3,5 +3,5 @@
 ---
 
 ## 📄 Pages
-- [[Shopdeck]]
+- [[Home]]
 - [[Setup-Environment]]
