@@ -23,7 +23,8 @@ Now we will create the shopdeck database:
 python manage.py migrate
 ```
 ### SSL setup
-Shopdeck needs a ssl certificate to work, if you are working in a development setup you can just autogenerate the certificate right away, you can do it manually but i prefer to use mkcert (the command can vary just make sure the executable name is the one you downloaded, for the ip you can use your local one or the wan one, depends on how your setup is):
+Shopdeck needs a ssl certificate to work, if you are working in a development environment you can just autogenerate it right away.<br>
+You can do it manually but i prefer to use mkcert (the command can vary depending on the version you downloaded, instead for the ip you can use your local one or the WAN one, it depends on how your setup is):
 ```
 ./mkcert-v1.4.4-linux-amd64 your_ip
 ```
