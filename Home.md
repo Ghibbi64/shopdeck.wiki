@@ -3,7 +3,7 @@ Welcome to shopdeck development wiki, here i will teach you everything you need 
 ***
 # Index
 ## First setup
-1. [Setup the environment and the server](Setup the environment and the servers)
+1. [Setup the environment and the server](https://github.com/Ghibbi64/shopdeck/wiki/Setup-the-environment-and-the-servers)
 2. Setup Mitmproxy
 3. Connect your 3ds
 ## Server configuration
