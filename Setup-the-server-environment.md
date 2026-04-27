@@ -1,4 +1,3 @@
-# Setup the environment and the server
 Ok this is relatively easy.
 ### Prerequisite
 - Python 3.12
