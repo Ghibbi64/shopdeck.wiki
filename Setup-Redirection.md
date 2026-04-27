@@ -1,4 +1,3 @@
-# Setup Redirection
 There are 2 ways to redirect the 3ds to your custom servers:
 1. Using a proxy<br>
 2. Making an IPS patch
