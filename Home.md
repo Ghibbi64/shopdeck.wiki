@@ -4,6 +4,6 @@ Welcome to shopdeck development wiki, here i will teach you everything you need 
 # Index
 ## First setup
 1. [Setup the environment and the server](https://github.com/Ghibbi64/shopdeck/wiki/Setup-the-server-environment)
-2. [Setup redirection](github.com/Ghibbi64/shopdeck/wiki/Setup-Redirection)
+2. [Setup redirection](Setup-Redirection)
 3. Connect your 3ds
 ## Server configuration
