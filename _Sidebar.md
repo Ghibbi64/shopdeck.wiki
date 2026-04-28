@@ -1,13 +1,13 @@
-* [Home](https://github.com/Ghibbi64/shopdeck/wiki)
+* ##[Home](https://github.com/Ghibbi64/shopdeck/wiki)
 
-* [Setup the server environment](https://github.com/Ghibbi64/shopdeck/wiki/Setup-the-server-environment)
+* ##[Setup the server environment](https://github.com/Ghibbi64/shopdeck/wiki/Setup-the-server-environment)
    * [Prerequisite](https://github.com/Ghibbi64/shopdeck/wiki/Setup-the-server-environment#prerequisite)
    * [Shopdeck setup](https://github.com/Ghibbi64/shopdeck/wiki/Setup-the-server-environment#shopdeck-setup)
    * [SSL setup](https://github.com/Ghibbi64/shopdeck/wiki/Setup-the-server-environment#ssl-setup)
    * [Finalizing everything](https://github.com/Ghibbi64/shopdeck/wiki/Setup-the-server-environment#finalizing-everything)
    * [DONE](https://github.com/Ghibbi64/shopdeck/wiki/Setup-the-server-environment#done)
 
-* [Setup Redirection](https://github.com/Ghibbi64/shopdeck/wiki/Setup-Redirection)
+* ##[Setup Redirection](https://github.com/Ghibbi64/shopdeck/wiki/Setup-Redirection)
    * [Mitmproxy](https://github.com/Ghibbi64/shopdeck/wiki/Setup-Redirection#mitmproxy)
    * [EXTRA](https://github.com/Ghibbi64/shopdeck/wiki/Setup-Redirection#extra)
    * [Customizing the rewrite script](https://github.com/Ghibbi64/shopdeck/wiki/Setup-Redirection#customizing-the-rewrite-script)
