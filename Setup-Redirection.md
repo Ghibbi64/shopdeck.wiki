@@ -5,6 +5,7 @@ There are 2 ways to redirect the 3ds to your custom servers:
 The IPS patch, even if interesting, is out of the scope of a developing environment, so i will just talk about the proxy.
 ## Mitmproxy
 Ok so speaking of proxy, the original shopdeck guide uses Charles Proxy, but i honestly don't like it very much, and i find mitm more versatile and scalable (if you want to use Charles you can find the guide in the original repo).<br>
+Just to add another thing, pretendo has a specific docker image called pretendo-docker that can also be used for this, i onestly prefer to use the python package of mitmproxy, so i will illustrate that, but be free to test.<br>
 Ok first of all you need a specific ssl certificate to be able to communicate with the 3ds, you can it from here [download](https://github.com/InternalLoss/3DS-SSL-Patch/raw/refs/heads/master/ClCertA.p12) and then you need to convert it to .pem with this:
 ```
 openssl pkcs12 -in ClCertA.p12 -out ClCert.pem -nodes
