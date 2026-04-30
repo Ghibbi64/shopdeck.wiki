@@ -15,7 +15,7 @@ To start the proxy server you can just do (remember to check if you are inside t
 ```
 ./start_mitmproxy.py
 ```
-**Also you need to be sure to allow in your server firewall the port 8080 in TCP!**
+**Also you need to be sure to allow in your server firewall the port 8888 in TCP!**
 ## EXTRA
 ### Customizing the rewrite script
 Ok you can find my rewrite template in the `mitmproxy` folder, they are already usable out of the box, but the beauty of mitmproxy is that you can customize it whatever you want, so use it as you like.
