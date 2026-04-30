@@ -1,7 +1,7 @@
 This is the last step and it's pretty easy.<br>
 To connect your 3ds to the proxy you need to go to **System Settings -> internet settings -> then select your connection you want to use and edit the settings of that -> select proxy and click yes -> and use these settings:**
 - IP: **your mitmproxy server IP** (can be in LAN or WAN depending on your setup)
-- PORT: **8080** (this is the standard for mitmproxy but you can change that)
+- PORT: **8888** (this is the standard for mitmproxy but you can change that)
 
 ***
 ## Using mitmweb interface
