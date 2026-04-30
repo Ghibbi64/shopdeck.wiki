@@ -12,3 +12,7 @@
    * [EXTRA](https://github.com/Ghibbi64/shopdeck/wiki/Setup-Redirection#extra)
    * [Customizing the rewrite script](https://github.com/Ghibbi64/shopdeck/wiki/Setup-Redirection#customizing-the-rewrite-script)
    * [Pretendo](https://github.com/Ghibbi64/shopdeck/wiki/Setup-Redirection#pretendo)
+
+* ## [Connect your 3ds](https://github.com/Ghibbi64/shopdeck/wiki/Connect-your-3ds)
+   * [Using mitmweb interface](https://github.com/Ghibbi64/shopdeck/wiki/Connect-your-3ds#using-mitmweb-interface)
+   * [Troubleshooting](https://github.com/Ghibbi64/shopdeck/wiki/Connect-your-3ds#troubleshooting)
