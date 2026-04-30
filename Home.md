@@ -5,5 +5,5 @@ Welcome to shopdeck development wiki, here i will teach you everything you need 
 ## First setup
 1. [Setup the environment and the server](Setup-the-server-environment)
 2. [Setup redirection](Setup-Redirection)
-3. Connect your 3ds
+3. [Connect your 3ds](Connect-your-3ds)
 ## Server configuration
